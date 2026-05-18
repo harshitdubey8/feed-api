@@ -5,10 +5,8 @@ This is the backend service for the Coaching App. It is built with Node.js, Expr
 ## 🎥 Video Demo
 
 <!-- Watch the video demo below to see the application in action: -->
+http://loom.com/share/166b7807b28b466087382ef7b355bfb1
 
-[![Watch the video](https://img.youtube.com/vi/YOUR_VIDEO_ID_HERE/maxresdefault.jpg)](https://youtu.be/YOUR_VIDEO_ID_HERE)
-
-*(Replace `YOUR_VIDEO_ID_HERE` with your actual YouTube or Vimeo video ID)*
 
 ---
 
